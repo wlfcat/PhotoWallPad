@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhotoWallPad 支持</title>
+<meta name="description" content="PhotoWallPad 支持页面：使用说明、常见问题与联系方式。">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f6f7f9;
+    --card: #ffffff;
+    --text: #1c1d21;
+    --muted: #5b606b;
+    --line: #e3e5ea;
+    --accent: #0a84ff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1115;
+      --card: #171a20;
+      --text: #eceef2;
+      --muted: #a0a6b2;
+      --line: #2a2e36;
+      --accent: #4aa3ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 32px 20px 64px;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.75 -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB",
+          "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 32px 28px 36px;
+  }
+  h1 {
+    margin: 0 0 6px;
+    font-size: 26px;
+    line-height: 1.35;
+    letter-spacing: .01em;
+  }
+  .date {
+    margin: 0 0 24px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  h2 {
+    margin: 28px 0 10px;
+    font-size: 18px;
+    line-height: 1.5;
+    padding-top: 4px;
+  }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 12px; padding-left: 22px; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); }
+  .qa { margin: 0 0 16px; }
+  .qa dt { font-weight: 600; margin-bottom: 2px; }
+  .qa dd { margin: 0 0 12px; color: var(--text); }
+  footer {
+    max-width: 720px;
+    margin: 20px auto 0;
+    color: var(--muted);
+    font-size: 13px;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>PhotoWallPad 支持</h1>
+  <p class="date">最后更新：2026-12-17</p>
+
+  <h2>PhotoWallPad 是什么</h2>
+  <p>PhotoWallPad 把 iPad 变成一面照片墙：自动轮播相册里的照片和视频，适合放在桌面、书架或展示架上当作电子相框。</p>
+  <p>App 完全在本地运行，不联网、不注册、不收集任何数据。</p>
+
+  <h2>使用说明</h2>
+  <ul>
+    <li><strong>开始使用</strong>：首次启动会先说明用途，点击「继续」后在系统弹窗里选择「允许完全访问」即可开始播放。</li>
+    <li><strong>唤出控制面板</strong>：轻点屏幕任意位置，面板会从底部滑出；几秒不操作会自动隐藏。</li>
+    <li><strong>固定面板</strong>：点面板上的图钉按钮，面板会一直留在屏幕上；再点一次恢复自动隐藏。</li>
+    <li><strong>展示模式</strong>：面板里可切换单屏、四宫格、九宫格、主次分栏、大小混排、斜切双栏、斜切三分等 12 种布局。</li>
+    <li><strong>切换效果</strong>：可选择淡入淡出、推移、缩放、翻转等 16 种切换动画，也可设为随机。</li>
+    <li><strong>栏目</strong>：可按年份、月份、收藏、回忆等维度挑选要播放的内容，可同时启用多个栏目。</li>
+    <li><strong>底部队列条</strong>：显示即将播放的下一批内容，可在面板里开关。</li>
+    <li><strong>单张时长</strong>：设置每张照片停留的秒数；视频会播放完整段后自动切换。</li>
+  </ul>
+
+  <h2>常见问题</h2>
+  <dl class="qa">
+    <dt>为什么屏幕是黑的、没有任何图片？</dt>
+    <dd>说明相册权限没有授予。请到「设置 → 隐私与安全性 → 照片 → PhotoWallPad」，选择「完全访问」。</dd>
+
+    <dt>我只想让 App 看到部分照片，可以吗？</dt>
+    <dd>可以。系统授权时选择「选择照片」，或在控制面板里点「选择更多照片」调整可见范围。App 只会展示被允许访问的内容。</dd>
+
+    <dt>我在相册里新拍了照片，照片墙上没有出现？</dt>
+    <dd>App 会自动监听相册变化，通常一两秒内就会把新内容加入播放队列。如果没出现，可以在控制面板里重新勾选一次栏目。</dd>
+
+    <dt>App 会上传我的照片吗？</dt>
+    <dd>不会。App 不发起任何网络请求，照片和视频始终留在你的 iPad 里。详见 <a href="https://wlfcat.github.io/PhotoWallPad/">隐私政策</a>。</dd>
+
+    <dt>支持哪些设备？</dt>
+    <dd>支持 iPadOS 17.0 及以上系统的 iPad 机型。</dd>
+  </dl>
+
+  <h2>联系我们</h2>
+  <p>如果遇到问题或有功能建议，欢迎发邮件告诉我们：<a href="mailto:wulongfei.me@hotmail.com">wulongfei.me@hotmail.com</a></p>
+  <p>我们通常会在两三个工作日内回复。</p>
+</main>
+<footer>PhotoWallPad · 支持</footer>
+</body>
+</html>
